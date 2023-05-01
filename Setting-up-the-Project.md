@@ -7,7 +7,7 @@
 3. If your node version is above 16 or below 12, switch to a node version between 12 and 16
 4. Install yarn <br>
 	> [Installation | Yarn](https://classic.yarnpkg.com/lang/en/docs/install/#mac-stable)<br>
-5. Clone the repo<br>
+5. Clone the uads-member-app repository<br>
 6. Open a terminal, enter the client folder using ```cd client``` then run ```yarn install``` to install dependencies <br>
 7. Create a file called ‘.env’ with the following content inside the client folder<br>
 	> *BASE_URL=http://localhost:9002*<br>
@@ -26,20 +26,21 @@
 12. Run ```yarn run dev``` to start on default port 9002<br>
 13. Return to the client terminal and run ```yarn start```<br>
 14. Follow the expo instructions. Press ```w``` to start the webpack server<br> 
+
 ## Mac
 1. Remove all versions of node from device if it exists<br>
-2. Utilise Node Version Manager and install npm and node<br>
+2. Utilise Node Version Manager and install npm and node (node version must be >= 12 and <= 16)<br>
 	> [Node Version Manager – nvm Install Guide](https://www.freecodecamp.org/news/node-version-manager-nvm-install-guide/)<br>
 3. Install yarn and check version by ```yarn --v```<br>
 	> [Installation | Yarn](https://classic.yarnpkg.com/lang/en/docs/install/#mac-stable)<br>
 	>If the version is not 1.22.4, run ```yarn set version 1.22.4``` yarn set version<br> 
 	Some other earlier versions not tested by the team may also work<br>
-4. Clone the repo<br>
-5. Open terminal, enter the client folder using ```cd client```, and run ```yarn``` or ```yarn install``` to install dependencies (This step will take a while)<br>
+4. Clone the uads-member-app repository<br>
+5. Open a terminal, enter the client folder using ```cd client```, and run ```yarn``` or ```yarn install``` to install dependencies (This step will take a while)<br>
 6. Go inside client folder and create a file called ‘.env’ with the following content<br>
 	> *BASE_URL=http://localhost:9002*<br>
 	> *API_KEY=AIzaSyCrlN9M3inv_lDEqBoa3AodLxhpvYd_iwI*<br>
-7. Open terminal under the server folder using ```cd server``` and run ```yarn``` or ```yarn install``` to install dependencies (This step will take a while)<br>
+7. Open a new terminal under the server folder using ```cd server``` and run ```yarn``` or ```yarn install``` to install dependencies (This step will take a while)<br>
 8. In MongoDB, Security → Database Access, click + Add New Database User<br>
 	> Choose ReadAndWriteAdmin in Built-in role <br>
 	> Fill the other information and click Add User <br>
