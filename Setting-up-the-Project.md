@@ -4,7 +4,7 @@
 2. Download Node Version Manager and install npm and node (node version must be >= 12 and <= 16)<br>
 [Node Version Manager – nvm Install Guide](https://www.freecodecamp.org/news/node-version-manager-nvm-install-guide/)
 3. Install yarn <br>
-[Installation | Yarn](https://classic.yarnpkg.com/lang/en/docs/install/#mac-stable)<br>
+[Installation | Yarn](https://classic.yarnpkg.com/lang/en/docs/install/#mac-stable)
 4.Clone the uads-member-app repository<br>
 5.Open a terminal, enter the client folder using ```cd client``` then run ```yarn install``` to install dependencies <br>
 6. Create a file called ‘.env’ with the following content inside the client folder<br>
