@@ -11,7 +11,7 @@
 6. Open a terminal, enter the client folder using ```cd client``` then run ```yarn install``` to install dependencies <br>
 7. Create a file called ‘.env’ with the following content inside the client folder<br>
 	> *BASE_URL=http://localhost:9002*<br>
-	> *API_KEY=AIzaSyCrlN9M3inv_lDEqBoa3AodLxhpvYd_iwI*<br>
+	> *API_KEY=ASK WDCC/UADS for access*<br>
 8. Open a new terminal, enter the server folder using ```cd server``` then run ```yarn install``` to install necessary packages<br>
 9. In MongoDB, Security → Database Access, click + Add New Database User<br>
 	> Choose ReadAndWriteAdmin in Built-in role <br>
